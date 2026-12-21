@@ -2,7 +2,7 @@
 Personal portfolio website for Mohammed Mushraff Qureshi, a Full Stack Developer. Built with HTML5, CSS3, Google Fonts, and Font Awesome, featuring a responsive navbar, hero section, skills showcase, and contact form designed for desktop and mobile screens.
 
 # Technologies Used:
-.Frontend: HTML5, CSS3 (Flexbox, CSS Variables, Media Queries)  
+-Frontend: HTML5, CSS3 (Flexbox, CSS Variables, Media Queries)  
 .Typography & Icons: Google Fonts (Poppins), Font Awesome  
 .Skills Highlighted: JavaScript, React.js, Node.js, Express.js, SQL  
 
